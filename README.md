@@ -16,13 +16,6 @@ available under **Evidence**. See [current release and verification](docs/CURREN
 The [presentation update](docs/CAMERA_R6_RELEASE.md) simplifies capture guidance
 without changing the model or workflow.
 
-![Historical r1 capture-first homepage, with the camera off](reports/media/camera-home-2026-09-23.png)
-
-Historical `camera-experimental-r1` interface captured on 23 September 2026,
-not the current r6 layout. The illustrated pair is not a photograph or model
-output. [Historical screenshot provenance and idle camera view](reports/media/CAMERA_SCREENSHOTS_2026-09-23.md) ·
-[Current release and interface](docs/CURRENT_RELEASE.md).
-
 ## Explore the project
 
 - **Capture and compare:** the experimental camera profile supports real camera
@@ -45,6 +38,7 @@ prerelease adds the experimental camera workflow and keeps the benchmark under
 **Evidence**. Changes on `main` do not automatically deploy. See the
 [current release and rollback guide](docs/CURRENT_RELEASE.md#operating-the-current-release). Neither profile needs a
 raw-dataset download, training, an account, or paid infrastructure to use.
+For interface history, see the [r1 screenshots and their provenance](reports/media/CAMERA_SCREENSHOTS_2026-09-23.md).
 
 ## At a glance
 
