@@ -1,18 +1,14 @@
 # PlateGauge
 
-**Capture a before-and-after pair. Explore the evidence behind the estimate.**
+PlateGauge runs experimental leftover estimation **on-device in the browser** and lets you inspect the evidence behind the model. It combines a React and TypeScript camera app with an ONNX Runtime Web inference worker and a benchmark of **514 photo pairs across 34 food categories**.
 
-[Open camera](https://aldaqrouqtaysir.github.io/plategauge/?capture=1) ·
-[Explore the evidence](https://aldaqrouqtaysir.github.io/plategauge/?view=evidence) ·
+[**Explore the evidence**](https://aldaqrouqtaysir.github.io/plategauge/?view=evidence) ·
+[Try the experimental camera](https://aldaqrouqtaysir.github.io/plategauge/?capture=1) ·
 [Benchmark results](docs/RESULTS.md) ·
 [Five-minute walkthrough](docs/REVIEWER_QUICKSTART.md) ·
 [Run locally](docs/DEVELOPMENT.md)
 
-PlateGauge combines a browser-local experimental camera workflow with an
-interactive computer-vision benchmark. Capture a single food item before and
-after, review the model's crop, and explicitly request an experimental estimate.
-Then explore the frozen evaluation to see where the model succeeds and fails.
-**Camera-photo accuracy has not been validated; this is not a food scale.**
+The evaluation held out entire food categories. Averaged across categories, mean absolute error was **9.79 percentage points** for the after-only MobileNet and **12.28** for the paired model. The demo lets you inspect those errors alongside the original examples. The camera uses the paired model and produces experimental estimates. Validation on new camera photos would require a separate study.
 
 The [r6 camera maintenance release](https://github.com/aldaqrouqtaysir/plategauge/releases/tag/camera-experimental-r6)
 is published, deployed and live-verified on 23 September 2026. The frozen benchmark remains
